@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0F1117] text-gray-100 font-sans antialiased;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #1A1D27; }
+  ::-webkit-scrollbar-thumb { background: #2A2D3A; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #6366F1; }
+}
+
+@layer components {
+  .glass {
+    @apply bg-[#1A1D27]/80 backdrop-blur-xl border border-[#2A2D3A]/50;
+  }
+  .card {
+    @apply bg-[#1A1D27] rounded-xl border border-[#2A2D3A] p-6;
+  }
+  .card-hover {
+    @apply card hover:border-accent/30 transition-all duration-300;
+  }
+  .btn-primary {
+    @apply bg-accent text-white px-4 py-2 rounded-lg font-medium hover:bg-accent-hover transition-all duration-200 disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply bg-[#1A1D27] text-gray-200 px-4 py-2 rounded-lg font-medium border border-[#2A2D3A] hover:border-accent/50 transition-all duration-200;
+  }
+  .input-field {
+    @apply w-full bg-[#14161E] border border-[#2A2D3A] rounded-lg px-4 py-2.5 text-gray-100 placeholder-gray-500 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 transition-all;
+  }
+  .badge {
+    @apply px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-green { @apply badge bg-green-500/20 text-green-400; }
+  .badge-yellow { @apply badge bg-yellow-500/20 text-yellow-400; }
+  .badge-red { @apply badge bg-red-500/20 text-red-400; }
+  .badge-blue { @apply badge bg-blue-500/20 text-blue-400; }
+  .badge-gray { @apply badge bg-gray-500/20 text-gray-400; }
+}

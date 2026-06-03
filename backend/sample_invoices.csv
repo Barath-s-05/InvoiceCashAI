@@ -1,0 +1,9 @@
+client_name,amount,issue_date,due_date,status,description
+Acme Corp,4500,2024-11-01,2024-12-01,pending,Q4 Consulting Services
+GlobalTech Solutions,8200,2024-11-05,2024-12-05,pending,Software License Renewal
+MediCore Health,15000,2024-10-15,2024-11-15,overdue,Medical Equipment
+BuildRight Construction,3200,2024-11-10,2024-12-10,pending,Project Materials
+DataStream Analytics,5500,2024-11-12,2024-12-12,pending,Data Analytics Suite
+GreenLeaf Energy,7800,2024-10-20,2024-11-20,overdue,Solar Panel Installation
+PrimeLine Retail,12000,2024-11-15,2024-12-15,pending,Inventory Management
+AeroSpace Dynamics,9500,2024-11-18,2024-12-18,pending,Component Testing
